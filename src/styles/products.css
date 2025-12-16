@@ -1,0 +1,152 @@
+.products-section {
+  padding: 80px 8%;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.products-section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* CATEGORY TABS */
+.product-tabs {
+  display: inline-flex;
+  gap: 10px;
+  background: #f3f3f3;
+  padding: 6px;
+  border-radius: 30px;
+  margin-bottom: 40px;
+}
+
+.product-tabs span {
+  padding: 6px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.product-tabs .active {
+  background: #ffffff;
+}
+
+/* PRODUCT WRAPPER */
+.product-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ARROWS */
+.arrow {
+  border: none;
+  background: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  flex: 1;
+}
+
+/* CARD */
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: left;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.category {
+  font-size: 12px;
+  color: #888;
+}
+
+.product-card h4 {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.rating {
+  color: #f6b01e;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-weight: 600;
+}
+
+/* ADD BUTTON */
+.add-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #0d1b39;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* VIEW ALL */
+.view-all {
+  margin-top: 40px;
+  color: #e58411;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .arrow {
+    display: none;
+  }
+}
+/* FLIP FIRST 3 PRODUCT IMAGES */
+.flip-img {
+  transform: scaleX(-1);
+}
+
+.arrow {
+  border: none;
+  background: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

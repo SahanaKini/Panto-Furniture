@@ -1,0 +1,32 @@
+:root {
+  --primary: #e58411;
+  --dark: #1e1e1e;
+  --gray: #7d7d7d;
+  --light: #f7f7f7;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--dark);
+  background: var(--white);
+}
+
+section {
+  padding: 80px 8%;
+}
+
+h1, h2 {
+  font-weight: 600;
+}
+
+p {
+  color: var(--gray);
+  line-height: 1.6;
+}
